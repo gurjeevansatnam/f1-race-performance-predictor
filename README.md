@@ -16,19 +16,19 @@ The prediction below updates itself every race weekend. A GitHub Actions job pul
 <!-- LIVE-PREDICTION:START -->
 ## Live prediction: 2026 Lusail
 
-**Predicted winner: Kimi ANTONELLI** (32% chance), predicted before qualifying using the pre-qualifying model: race Elo, recent qualifying form.
+**Predicted winner: George RUSSELL** (63% chance), predicted after qualifying using the post-qualifying model: grid position, gap to pole, qualifying Elo.
 
 | # | Driver | Team | Win chance |
 |---|---|---|---|
-| 1 | Kimi ANTONELLI | Mercedes | 32% |
-| 2 | Max VERSTAPPEN | Red Bull Racing | 25% |
-| 3 | Lando NORRIS | McLaren | 13% |
-| 4 | Charles LECLERC | Ferrari | 8% |
-| 5 | George RUSSELL | Mercedes | 7% |
+| 1 | George RUSSELL | Mercedes | 63% |
+| 2 | Kimi ANTONELLI | Mercedes | 22% |
+| 3 | Lando NORRIS | McLaren | 7% |
+| 4 | Oscar PIASTRI | McLaren | 3% |
+| 5 | Max VERSTAPPEN | Red Bull Racing | 2% |
 
 ![Live prediction](results/live_prediction.png)
 
-_Updated automatically 22 Nov 2026 19:44 UTC_
+_Updated automatically 28 Nov 2026 23:42 UTC_
 <!-- LIVE-PREDICTION:END -->
 
 ## Results
