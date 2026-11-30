@@ -14,21 +14,21 @@ There are two models:
 The prediction below updates itself every race weekend. A GitHub Actions job pulls the latest data from the OpenF1 API every 3 hours and switches from the pre- to the post-qualifying model as soon as the qualifying results are published.
 
 <!-- LIVE-PREDICTION:START -->
-## Live prediction: 2026 Lusail
+## Live prediction: 2026 Yas Marina Circuit
 
-**Predicted winner: George RUSSELL** (63% chance), predicted after qualifying using the post-qualifying model: grid position, gap to pole, qualifying Elo.
+**Predicted winner: Kimi ANTONELLI** (37% chance), predicted before qualifying using the pre-qualifying model: race Elo, recent qualifying form.
 
 | # | Driver | Team | Win chance |
 |---|---|---|---|
-| 1 | George RUSSELL | Mercedes | 63% |
-| 2 | Kimi ANTONELLI | Mercedes | 22% |
-| 3 | Lando NORRIS | McLaren | 7% |
-| 4 | Oscar PIASTRI | McLaren | 3% |
-| 5 | Max VERSTAPPEN | Red Bull Racing | 2% |
+| 1 | Kimi ANTONELLI | Mercedes | 37% |
+| 2 | Max VERSTAPPEN | Red Bull Racing | 19% |
+| 3 | Lando NORRIS | McLaren | 13% |
+| 4 | George RUSSELL | Mercedes | 10% |
+| 5 | Charles LECLERC | Ferrari | 6% |
 
 ![Live prediction](results/live_prediction.png)
 
-_Updated automatically 28 Nov 2026 23:42 UTC_
+_Updated automatically 30 Nov 2026 00:20 UTC_
 <!-- LIVE-PREDICTION:END -->
 
 ## Results
