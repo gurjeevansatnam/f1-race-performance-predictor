@@ -16,19 +16,19 @@ The prediction below updates itself every race weekend. A GitHub Actions job pul
 <!-- LIVE-PREDICTION:START -->
 ## Live prediction: 2026 Yas Marina Circuit
 
-**Predicted winner: Kimi ANTONELLI** (37% chance), predicted before qualifying using the pre-qualifying model: race Elo, recent qualifying form.
+**Predicted winner: Isack HADJAR** (38% chance), predicted after qualifying using the post-qualifying model: grid position, gap to pole, qualifying Elo.
 
 | # | Driver | Team | Win chance |
 |---|---|---|---|
-| 1 | Kimi ANTONELLI | Mercedes | 37% |
-| 2 | Max VERSTAPPEN | Red Bull Racing | 19% |
-| 3 | Lando NORRIS | McLaren | 13% |
-| 4 | George RUSSELL | Mercedes | 10% |
-| 5 | Charles LECLERC | Ferrari | 6% |
+| 1 | Isack HADJAR | Red Bull Racing | 38% |
+| 2 | Kimi ANTONELLI | Mercedes | 26% |
+| 3 | George RUSSELL | Mercedes | 15% |
+| 4 | Max VERSTAPPEN | Red Bull Racing | 7% |
+| 5 | Oscar PIASTRI | McLaren | 4% |
 
 ![Live prediction](results/live_prediction.png)
 
-_Updated automatically 30 Nov 2026 00:20 UTC_
+_Updated automatically 05 Dec 2026 18:02 UTC_
 <!-- LIVE-PREDICTION:END -->
 
 ## Results
