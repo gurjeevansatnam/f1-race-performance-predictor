@@ -14,21 +14,11 @@ There are two models:
 The prediction below updates itself every race weekend. A GitHub Actions job pulls the latest data from the OpenF1 API every 3 hours and switches from the pre- to the post-qualifying model as soon as the qualifying results are published.
 
 <!-- LIVE-PREDICTION:START -->
-## Live prediction: 2026 Yas Marina Circuit
+## Live prediction
 
-**Predicted winner: Isack HADJAR** (38% chance), predicted after qualifying using the post-qualifying model: grid position, gap to pole, qualifying Elo.
+No more races this season - predictions start again next season.
 
-| # | Driver | Team | Win chance |
-|---|---|---|---|
-| 1 | Isack HADJAR | Red Bull Racing | 38% |
-| 2 | Kimi ANTONELLI | Mercedes | 26% |
-| 3 | George RUSSELL | Mercedes | 15% |
-| 4 | Max VERSTAPPEN | Red Bull Racing | 7% |
-| 5 | Oscar PIASTRI | McLaren | 4% |
-
-![Live prediction](results/live_prediction.png)
-
-_Updated automatically 05 Dec 2026 18:02 UTC_
+_Updated automatically 06 Dec 2026 17:55 UTC_
 <!-- LIVE-PREDICTION:END -->
 
 ## Results
